@@ -77,10 +77,11 @@ sukhman = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 GEN AI PROJECT NAME</h3>
+      <h3>🤖 <a href="https://github.com/Sukhmank5/llm-sentiment-benchmark">LLM Sentiment Benchmark</a></h3>
       <sub><b>Generative AI · Class Project</b></sub>
-      <p>WHAT IT DOES, IN ONE OR TWO SENTENCES.</p>
-      <p><code>Python</code> <code>TOOL</code></p>
+      <p>Tested 5 pretrained Hugging Face models on 500 IMDB movie reviews. The best one, RoBERTa-large, hit 94.4% accuracy.</p>
+      <p><code>Python</code> <code>Hugging Face</code> <code>PyTorch</code></p>
+      <a href="https://github.com/Sukhmank5/llm-sentiment-benchmark"><img src="https://img.shields.io/badge/Code-3A2C26?style=for-the-badge" alt="Code" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>📈 <a href="https://github.com/Sukhmank5/Data-analysis-optimization-R">S&P 500 Valuation</a></h3>
