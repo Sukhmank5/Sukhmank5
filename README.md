@@ -1,5 +1,3 @@
-
-[README-3.md](https://github.com/user-attachments/files/36833519/README-3.md)
 <p align="center">
   <a href="https://github.com/Sukhmank5"><img src="banner.svg" width="100%" alt="Hello, I'm Sukhman Kaur. Data Science and Analytics, UC Merced 2026." /></a>
 </p>
